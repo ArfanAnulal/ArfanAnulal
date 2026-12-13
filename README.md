@@ -121,7 +121,7 @@ Full-stack waste-reporting platform (Mobile & Web) where users submit photo repo
 
 <img src="https://stats-gamma-jet.vercel.app/api/top-langs/?username=ArfanAnulal&theme=react&hide_border=false&layout=compact" />
 
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArfanAnulal&radius=16&theme=react&area=true&order=5&hide_border=true&hide_title=false" height="300" alt="activity-graph graph"  />
+ <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArfanAnulal&radius=16&theme=react&area=true&order=5&hide_border=true&hide_title=false" height="300" alt="activity-graph graph"  /> -->
 
 </div>
 
